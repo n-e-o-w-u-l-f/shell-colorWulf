@@ -152,6 +152,32 @@ grep -Fq 'PS1="COLORFUL> "' "$recovery_home/.bashrc"
 grep -Fq '# BEGIN PC-MESH' "$recovery_home/.bashrc"
 test "$(grep -Fc '# >>> shell-color setup >>>' "$recovery_home/.bashrc")" -eq 1
 test "$(find "$recovery_home" -name '*.bak' | wc -l)" -eq 1
+
+check_unsafe_repair() {
+  local expected=$1 mode output status
+  cp "$recovery_home/.bashrc" "$recovery_home/unsafe-original" || return 1
+  for mode in --audit --apply; do
+    status=0
+    output=$(HOME="$recovery_home" bash "$PROJECT_DIR/install/repair-shell-color-bash.sh" "$mode" 2>&1) || status=$?
+    if [[ "$status" -ne 3 || "$output" != *"$expected"* ]]; then
+      printf 'Unsafe Bash recovery (%s) returned %s instead of %s: %s\n' "$mode" "$status" "$expected" "$output" >&2
+      return 1
+    fi
+    cmp "$recovery_home/.bashrc" "$recovery_home/unsafe-original" || return 1
+    test "$(find "$recovery_home" -name '*.bak' | wc -l)" -eq 1 || return 1
+  done
+}
+start='# >>> shell-color setup >>>'
+end='# <<< shell-color setup <<<'
+printf '%s\n' "$end" "$start" > "$recovery_home/.bashrc"
+check_unsafe_repair BROKEN_MARKERS || exit 1
+printf '%s\n' "$start" "$end" "$start" "$end" > "$recovery_home/.bashrc"
+check_unsafe_repair BROKEN_MARKERS || exit 1
+printf 'if then\n' > "$recovery_home/.bashrc"
+check_unsafe_repair INVALID_STARTUP || exit 1
+printf 'PS1="Preserve me"\n' > "$recovery_home/.bashrc"
+printf 'if then\n' > "$recovery_home/.local/share/shell-color/shell-color.sh"
+check_unsafe_repair INVALID_RUNTIME || exit 1
 rm -rf -- "$recovery_home"
 
 printf 'Linux tests passed.\n'
