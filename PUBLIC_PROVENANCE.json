@@ -87,7 +87,7 @@
     },
     {
       "path": "tests/test-linux.sh",
-      "sha256": "36c2fce3b7cf48be4c4549161a22f514bc0d36beb29a6b3d4acf1aaf96723760"
+      "sha256": "3efd9ebbdd590cfb3700f65fa4d11e15be2ebe5856454ad9a518ae56b9b21b70"
     },
     {
       "path": "tests/test-links.sh",
@@ -199,7 +199,7 @@
     },
     {
       "path": "install/repair-shell-color-bash.sh",
-      "sha256": "9e0b635718f67176664fbdae4755dbeb9d89d1974006f41c4a62f18bf1eb1bf9"
+      "sha256": "5c9c64e9b10ce7149a0f6ad7624dfffcbaa588fd77eb69464d7ce893fea78f43"
     },
     {
       "path": "Readme.md",
