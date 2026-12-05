@@ -13,6 +13,7 @@ package() {
   cd "$srcdir/$pkgname-$pkgver"
   install -Dm755 bin/shell-color "$pkgdir/usr/bin/shell-color"
   install -Dm644 src/shell-color.sh "$pkgdir/usr/share/shell-color/shell-color.sh"
+  install -Dm755 install/repair-shell-color-bash.sh "$pkgdir/usr/share/shell-color/repair-shell-color-bash.sh"
   install -Dm644 profile.d/shell-color.sh "$pkgdir/etc/profile.d/shell-color.sh"
   install -Dm644 LICENCE.md "$pkgdir/usr/share/licenses/shell-color/LICENCE.md"
 }

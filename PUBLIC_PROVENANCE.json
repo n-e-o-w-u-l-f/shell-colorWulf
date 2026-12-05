@@ -63,7 +63,7 @@
     },
     {
       "path": "docs/PACKAGING.md",
-      "sha256": "c4d2dd7e6854b6ba1d2d25c70697d8a8530aecdc2f6700fb9020e59030289d3c"
+      "sha256": "fc8f01e123faa198f5c5d7a5048647fd0c74818faa7eb40e598587045f3ace25"
     },
     {
       "path": "docs/WINDOWS.md",
@@ -111,7 +111,7 @@
     },
     {
       "path": "packaging/arch/PKGBUILD",
-      "sha256": "4f047f1cfd6752643c0b96d01920737316ec81d58a843854cca9d87b0901eb71"
+      "sha256": "6b9e4c3650a594d12377bc0609b18f93301c0c9a1060f99004613b9bd31612ef"
     },
     {
       "path": "packaging/debian/control",
@@ -135,7 +135,7 @@
     },
     {
       "path": "scripts/build-arch.sh",
-      "sha256": "d971b4967e0572882940839478d24179790356d5d92c0fd7f14892511db76d42"
+      "sha256": "d307d1854fc66bec79126c91386b94b72426440196528b5c56c60fcb157d83f3"
     },
     {
       "path": "scripts/build-deb.sh",

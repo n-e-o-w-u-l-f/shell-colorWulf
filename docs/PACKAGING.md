@@ -15,6 +15,20 @@ and `CHANGELOG.md` in one commit.
 | `make arch` | `tar`, `zstd` | `.pkg.tar.zst` and legacy `.pkg.tar.gz` |
 | `make packages` | all available tools | all targets above |
 
+## Bash recovery with the Arch package
+
+The Arch package includes the Bash recovery helper at
+`/usr/share/shell-color/repair-shell-color-bash.sh`. Check the startup file as
+its owner before applying any changes.
+
+```bash
+bash /usr/share/shell-color/repair-shell-color-bash.sh --audit
+```
+
+The audit returns `1` when it finds a runtime and no loader. Review the
+reported runtime and startup file before running the helper with `--apply`.
+The helper preserves custom loaders and rejects malformed startup files.
+
 ## Local CI entry points
 
 Run `./ci/linux.sh` to execute Linux tests, Markdown-link validation, ShellCheck,

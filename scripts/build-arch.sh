@@ -14,6 +14,7 @@ mkdir -p "$STAGE/usr/bin" "$STAGE/usr/share/shell-color" \
   "$STAGE/usr/share/licenses/shell-color" "$STAGE/etc/profile.d" "$PROJECT_DIR/dist"
 install -m 0755 "$PROJECT_DIR/bin/shell-color" "$STAGE/usr/bin/shell-color"
 install -m 0644 "$PROJECT_DIR/src/shell-color.sh" "$STAGE/usr/share/shell-color/shell-color.sh"
+install -m 0755 "$PROJECT_DIR/install/repair-shell-color-bash.sh" "$STAGE/usr/share/shell-color/repair-shell-color-bash.sh"
 install -m 0644 "$PROJECT_DIR/profile.d/shell-color.sh" "$STAGE/etc/profile.d/shell-color.sh"
 install -m 0644 "$PROJECT_DIR/LICENCE.md" "$STAGE/usr/share/licenses/shell-color/LICENCE.md"
 cat > "$STAGE/.PKGINFO" <<EOF
