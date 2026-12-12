@@ -1,6 +1,6 @@
-# Shell-Color
+# shell-colorWulf
 
-[English](Readme.md) · [Deutsch](docs/Readme.de.md) · [Français](docs/Readme.fr.md) · [Español](docs/Readme.es.md) · [Русский](docs/Readme.ru.md) · [Polski](docs/Readme.pl.md)
+[English](Readme.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Русский](README.ru.md) · [Polski](README.pl.md)
 
 Open-source terminal prompt colour toolkit for **Linux, Windows, NetBSD and FreeBSD**. This public distribution is exported from a separate private development repository using an explicit allowlist, secret scanner and tests. It contains no private Git history or machine-specific configuration.
 
