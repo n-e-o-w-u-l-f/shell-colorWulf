@@ -1,6 +1,6 @@
 # Shell-Color
 
-[English](../Readme.md) · [Deutsch](Readme.de.md) · [Français](Readme.fr.md) · [Español](Readme.es.md) · [Русский](Readme.ru.md) · [Polski](Readme.pl.md)
+[English](../README.md) · [Deutsch](Readme.de.md) · [Français](Readme.fr.md) · [Español](Readme.es.md) · [Русский](Readme.ru.md) · [Polski](Readme.pl.md)
 
 Shell-Color to narzędzie o otwartym kodzie źródłowym do zmiany kolorów znaku zachęty w systemach **Linux, Windows, NetBSD i FreeBSD**.
 

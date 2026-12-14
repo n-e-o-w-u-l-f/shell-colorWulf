@@ -59,7 +59,7 @@
     },
     {
       "path": "docs/COMMAND_REFERENCE.md",
-      "sha256": "e0dac98f10802266a77874b4c795f05d3c7b21ae33ca95027e5ee7086f0e086e"
+      "sha256": "7993b1c3f780a459a9f4f26a5bf666165b32dea79b2af7b279b1d7c90c8a7385"
     },
     {
       "path": "docs/PACKAGING.md",
@@ -151,7 +151,7 @@
     },
     {
       "path": "scripts/build-tarball.sh",
-      "sha256": "999941097cfacca560d63d518fdcb1b378864316f58bd48d479f2ae2c106bc4b"
+      "sha256": "b70e37a34aafa71af57200db600f4c754a52117ad0d9827bbb2bfbdbb104f91d"
     },
     {
       "path": "scripts/build-bsd-tarballs.sh",
@@ -202,12 +202,12 @@
       "sha256": "5c9c64e9b10ce7149a0f6ad7624dfffcbaa588fd77eb69464d7ce893fea78f43"
     },
     {
-      "path": "Readme.md",
-      "sha256": "384549b04dfa5b33bed9fbbc1f87c2801cf92cf61b86cc4065e97bde1cedb56c"
+      "path": "README.md",
+      "sha256": "5e0a375e902e600fbb23a8c9afacc3affc1e6a7cab4647b24317882e6fbcd3ed"
     },
     {
       "path": ".github/workflows/release.yml",
-      "sha256": "8e95d4b2e18ef96a1beb050b482a2efc08e107dbe005242a6db692fa680c49ad"
+      "sha256": "c4ba2ac97924e02d3452bb0495abf7e7dfc782aed1e02029c628bf7d6ca558f7"
     },
     {
       "path": ".github/workflows/ci.yml",
@@ -215,23 +215,43 @@
     },
     {
       "path": "docs/Readme.de.md",
-      "sha256": "b896905db941efc8c81cefb4e3096a7f3507ff6d8eef65f8c879b08f7f3f847e"
+      "sha256": "326cab6feffefa9923c5cb141357c2a43295e240087485a97efd3e0706c16644"
     },
     {
       "path": "docs/Readme.fr.md",
-      "sha256": "7d098dd62004c32cc1f924745eb4a6160dc3f7dfeae54dca8a33dadc3fe4e697"
+      "sha256": "4f82c20528127c3de04e3c02ec001decbfba865b9b0484150dc07a20188892e8"
     },
     {
       "path": "docs/Readme.es.md",
-      "sha256": "051bea04d88c67a3b50924ebb8cc368f420d7b141e1aa8a0890d94285c5e7dcf"
+      "sha256": "6f971b42295e6892323f4069e30dd4cf6ba1db62213d4536849d0961250e0832"
     },
     {
       "path": "docs/Readme.ru.md",
-      "sha256": "d487cbd84ba5b5d7ec487d419a521027d1686b373b3846f2afd90383c8c67496"
+      "sha256": "d4160180eab7fcf9b5c09449f7a7288f6228d47c86f52a5466363ace1f273b43"
     },
     {
       "path": "docs/Readme.pl.md",
-      "sha256": "292ad7e7cfb878639b280b8ccc9d1201d5849c83f910919a45418685c229b0ee"
+      "sha256": "b1766ac47f4654833e19dfeed401f50f57241a567dd9673b7a7ec3bf3b393e42"
+    },
+    {
+      "path": "README.de.md",
+      "sha256": "ff4ca264cdb755e5ceb38d3e002896cc86c23060fef0cda86bfa66741c3895e2"
+    },
+    {
+      "path": "README.es.md",
+      "sha256": "e02dcf0a9de3162c6db0168a3c9086a138537139a9c74bac6834406a9624939d"
+    },
+    {
+      "path": "README.fr.md",
+      "sha256": "e8cad1fdf6b55a23452436aac0f7002bb481c45d10caa89f6f4e7baf2c9975da"
+    },
+    {
+      "path": "README.pl.md",
+      "sha256": "9173c37f551b7edbb13feb447055c8fef588d7f156fb8f8eb5503c762646b710"
+    },
+    {
+      "path": "README.ru.md",
+      "sha256": "1594150b191c18e01a8bd78e38b30e85fc65b7695aa467c6d393d6ead2f40732"
     }
   ]
 }

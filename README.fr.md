@@ -1,6 +1,6 @@
 # shell-colorWulf
 
-[English](Readme.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Русский](README.ru.md) · [Polski](README.pl.md)
+[English](README.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Русский](README.ru.md) · [Polski](README.pl.md)
 
 Shell-Color est un outil libre de personnalisation des couleurs de l’invite de commande sous **Linux, Windows, NetBSD et FreeBSD**.
 

@@ -1,6 +1,6 @@
 # shell-colorWulf
 
-[English](Readme.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Русский](README.ru.md) · [Polski](README.pl.md)
+[English](README.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Русский](README.ru.md) · [Polski](README.pl.md)
 
 Shell-Color to narzędzie o otwartym kodzie źródłowym do zmiany kolorów znaku zachęty w systemach **Linux, Windows, NetBSD i FreeBSD**.
 

@@ -8,10 +8,11 @@ STAGE_DIR="$PROJECT_DIR/build/shell-color-$VERSION"
 
 rm -rf -- "$STAGE_DIR"
 mkdir -p "$STAGE_DIR"
+cd -- "$PROJECT_DIR"
 # Use only files physically present in the reviewed source tree. The public
 # export is intentionally narrower than the private development checkout.
 for item in bin ci docs install packaging profile.d scripts src tests windows \
-  Readme.md CHANGELOG.md CODE_OF_CONDUCT.md CONTRIBUTING.md \
+  README*.md CHANGELOG.md CODE_OF_CONDUCT.md CONTRIBUTING.md \
   LICENCE.md SECURITY.md SUPPORT.md Makefile flake.nix VERSION
 do
   [ ! -e "$PROJECT_DIR/$item" ] || cp -R "$PROJECT_DIR/$item" "$STAGE_DIR/"

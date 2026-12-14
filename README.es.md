@@ -1,6 +1,6 @@
 # shell-colorWulf
 
-[English](Readme.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Русский](README.ru.md) · [Polski](README.pl.md)
+[English](README.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Русский](README.ru.md) · [Polski](README.pl.md)
 
 Shell-Color es una herramienta de código abierto para personalizar los colores del indicador de comandos en **Linux, Windows, NetBSD y FreeBSD**.
 

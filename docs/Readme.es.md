@@ -1,6 +1,6 @@
 # Shell-Color
 
-[English](../Readme.md) · [Deutsch](Readme.de.md) · [Français](Readme.fr.md) · [Español](Readme.es.md) · [Русский](Readme.ru.md) · [Polski](Readme.pl.md)
+[English](../README.md) · [Deutsch](Readme.de.md) · [Français](Readme.fr.md) · [Español](Readme.es.md) · [Русский](Readme.ru.md) · [Polski](Readme.pl.md)
 
 Shell-Color es una herramienta de código abierto para personalizar los colores del indicador de comandos en **Linux, Windows, NetBSD y FreeBSD**.
 

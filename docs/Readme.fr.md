@@ -1,6 +1,6 @@
 # Shell-Color
 
-[English](../Readme.md) · [Deutsch](Readme.de.md) · [Français](Readme.fr.md) · [Español](Readme.es.md) · [Русский](Readme.ru.md) · [Polski](Readme.pl.md)
+[English](../README.md) · [Deutsch](Readme.de.md) · [Français](Readme.fr.md) · [Español](Readme.es.md) · [Русский](Readme.ru.md) · [Polski](Readme.pl.md)
 
 Shell-Color est un outil libre de personnalisation des couleurs de l’invite de commande sous **Linux, Windows, NetBSD et FreeBSD**.
 
