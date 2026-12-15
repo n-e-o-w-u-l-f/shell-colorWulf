@@ -6,6 +6,8 @@ Shell-Color ist ein quelloffenes Werkzeug für farbige Eingabeaufforderungen unt
 
 ## Installation
 
+Auf FreeBSD und NetBSD einen absoluten Installationspfad verwenden. Leerzeichen sind möglich. Anführungszeichen, Rückstriche, Dollarzeichen, Graviszeichen und Zeilenumbrüche werden vor dem Anlegen von Dateien abgewiesen.
+
 | Plattform | Shell | Installation |
 |---|---|---|
 | Debian, Ubuntu, Raspberry Pi OS, Arch, Fedora, Alpine, Void, Gentoo, NixOS | Bash | `bash install/install.sh` oder ein Paketrezept unter `packaging/` |

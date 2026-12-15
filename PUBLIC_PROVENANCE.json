@@ -11,7 +11,7 @@
     },
     {
       "path": "Makefile",
-      "sha256": "4a7870be11049c4c64de9304392246473255d53cecfb8bbb772760cd5361b1a7"
+      "sha256": "770eae308474e64f8491e02aec54b2fbf29ea02fce78e8960ff7c7bc6fdd2080"
     },
     {
       "path": "bin/shell-color",
@@ -47,11 +47,11 @@
     },
     {
       "path": "install/install-netbsd.sh",
-      "sha256": "779cf33daf8c2102e4ab1b7021a9313edee45a7e217021e0dfe2938d94204725"
+      "sha256": "6131f76032db9ce34b6b1dfb4d8440bcdc9240790ecf4eb7a5fd337099b2943d"
     },
     {
       "path": "install/install-freebsd.sh",
-      "sha256": "9767d03ff41b3b326bead9ad6898db241bb00fab749814c85489404d4f367c68"
+      "sha256": "5b2db54c9dc29eb735d8165397d1c0f4eca900041b0017155e87827fd6c39e4d"
     },
     {
       "path": "profile.d/shell-color.sh",
@@ -87,7 +87,7 @@
     },
     {
       "path": "tests/test-linux.sh",
-      "sha256": "3efd9ebbdd590cfb3700f65fa4d11e15be2ebe5856454ad9a518ae56b9b21b70"
+      "sha256": "0201bc8940b94eeeee110fa0ae534a704736bac91790f2178f6341cc472e16ca"
     },
     {
       "path": "tests/test-links.sh",
@@ -99,11 +99,11 @@
     },
     {
       "path": "tests/test-netbsd.sh",
-      "sha256": "f935199fa0a02cb99a528d917fe85da48ffb3a29731a023eee658ab14ee7abde"
+      "sha256": "29742af9b46258a989ca6bc07778aeaaf2ff3a55a919f728f17616b1568b64bb"
     },
     {
       "path": "tests/test-freebsd.sh",
-      "sha256": "68ec2e7925e3da4da31d937660ff666d376ff2f4be323bccf6dd16524cca5618"
+      "sha256": "b2dad8e96e055c1208a2fd43c0bf90a041dece5c029fca5362de01d09a255f6f"
     },
     {
       "path": "packaging/alpine/APKBUILD",
@@ -203,7 +203,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "5e0a375e902e600fbb23a8c9afacc3affc1e6a7cab4647b24317882e6fbcd3ed"
+      "sha256": "ba33a58f07caa7f117df6a8788d982edd3d2e010eaa536679bb8dc5dabd7e010"
     },
     {
       "path": ".github/workflows/release.yml",
@@ -235,23 +235,23 @@
     },
     {
       "path": "README.de.md",
-      "sha256": "ff4ca264cdb755e5ceb38d3e002896cc86c23060fef0cda86bfa66741c3895e2"
+      "sha256": "fa7a74a8bc0773fdfee851b6bd0ab1bba8e4af632f376f9555ffa17d152702b1"
     },
     {
       "path": "README.es.md",
-      "sha256": "e02dcf0a9de3162c6db0168a3c9086a138537139a9c74bac6834406a9624939d"
+      "sha256": "6d200d9287f7d805be342cdebcf4d3d3253dade46a0b23540489feda3c6b5686"
     },
     {
       "path": "README.fr.md",
-      "sha256": "e8cad1fdf6b55a23452436aac0f7002bb481c45d10caa89f6f4e7baf2c9975da"
+      "sha256": "00088cc531775fefc35f54ab6211010bc0afbd093a67f2bebd9ab79bf21e25c8"
     },
     {
       "path": "README.pl.md",
-      "sha256": "9173c37f551b7edbb13feb447055c8fef588d7f156fb8f8eb5503c762646b710"
+      "sha256": "f35f97aa8b4cffbbd7ae5209c154747ae7cb3e839c72027167ff537407cfd066"
     },
     {
       "path": "README.ru.md",
-      "sha256": "1594150b191c18e01a8bd78e38b30e85fc65b7695aa467c6d393d6ead2f40732"
+      "sha256": "1cf20d25a9df7955a4d8d711f4c58f2b50397bdad2dd587677b598cf213f7338"
     }
   ]
 }

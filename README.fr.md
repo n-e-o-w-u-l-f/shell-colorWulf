@@ -6,6 +6,8 @@ Shell-Color est un outil libre de personnalisation des couleurs de l’invite de
 
 ## Installation
 
+Sur FreeBSD et NetBSD, utilisez un chemin absolu. Les espaces sont acceptées. Les guillemets, apostrophes, barres obliques inverses, signes dollar, accents graves et sauts de ligne sont refusés avant la création des fichiers.
+
 | Plateforme | Shell | Installation |
 |---|---|---|
 | Debian, Ubuntu, Raspberry Pi OS, Arch, Fedora, Alpine, Void, Gentoo, NixOS | Bash | `bash install/install.sh` ou une recette de paquet dans `packaging/` |

@@ -19,7 +19,7 @@ test-windows:
 	@if command -v pwsh >/dev/null 2>&1; then pwsh -NoProfile -File ./tests/test-windows.ps1; else echo "pwsh not installed; Windows tests skipped"; fi
 
 lint:
-	@if command -v shellcheck >/dev/null 2>&1; then shellcheck bin/shell-color ci/linux.sh install/*.sh profile.d/shell-color.sh scripts/*.sh tests/*.sh; else echo "shellcheck not installed; lint skipped"; fi
+	@if command -v shellcheck >/dev/null 2>&1; then shellcheck -x bin/shell-color ci/linux.sh install/*.sh profile.d/shell-color.sh scripts/*.sh tests/*.sh; else echo "shellcheck not installed; lint skipped"; fi
 
 ci-linux:
 	./ci/linux.sh

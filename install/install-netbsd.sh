@@ -16,6 +16,10 @@ while [ "$#" -gt 0 ]; do
   esac
   shift
 done
+# The prefix is embedded in a double-quoted path in a shell startup file.
+case $prefix in /*) ;; *) printf '%s\n' 'Absolute prefix required' >&2; exit 2 ;; esac
+case $prefix in *\"*|*\'*|*\\*|*\$*|*\`*|*'
+'*) printf '%s\n' 'Unsafe prefix' >&2; exit 2 ;; esac
 [ -r "$root/src/shell-color-netbsd.sh" ] || exit 1
 [ -r "$root/bin/shell-color-netbsd" ] || exit 1
 mkdir -p "$prefix/share/shell-color" "$prefix/bin"

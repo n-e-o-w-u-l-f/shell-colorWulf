@@ -15,9 +15,9 @@ while [ "$#" -gt 0 ]; do
     esac
     shift
 done
-# Reject paths unsafe to embed into the shell's startup configuration.
+# The prefix is embedded in a double-quoted path in a shell startup file.
 case $prefix in /*) ;; *) printf '%s\n' 'Absolute prefix required' >&2; exit 2 ;; esac
-case $prefix in *\"*|*\'*|*'\\'*|*'
+case $prefix in *\"*|*\'*|*\\*|*\$*|*\`*|*'
 '*) printf '%s\n' 'Unsafe prefix' >&2; exit 2 ;; esac
 [ -r "$root/src/shell-color-freebsd.sh" ] || exit 1
 [ -r "$root/bin/shell-color-freebsd" ] || exit 1
@@ -49,5 +49,5 @@ write_block "$rc" "[ -r \"$prefix/share/shell-color/shell-color-freebsd.sh\" ] &
 start='# >>> shell-color-freebsd-login >>>'
 end='# <<< shell-color-freebsd-login <<<'
 write_block "$login_rc" "case \$- in *i*) [ -r \"$prefix/share/shell-color/shell-color-freebsd.sh\" ] && . \"$prefix/share/shell-color/shell-color-freebsd.sh\" ;; esac
-[ -n \"${ENV-}\" ] || { ENV=\"\$HOME/.shrc\"; export ENV; }" "$start" "$end"
+[ -n \"\${ENV-}\" ] || { ENV=\"\$HOME/.shrc\"; export ENV; }" "$start" "$end"
 printf 'Installed native FreeBSD sh adapter to %s (new sessions only)\n' "$prefix"

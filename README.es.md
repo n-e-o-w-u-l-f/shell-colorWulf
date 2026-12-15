@@ -6,6 +6,8 @@ Shell-Color es una herramienta de código abierto para personalizar los colores 
 
 ## Instalación
 
+En FreeBSD y NetBSD usa una ruta absoluta. Se admiten espacios. Se rechazan comillas, contrabarras, signos de dólar, acentos graves y saltos de línea antes de crear archivos.
+
 | Plataforma | Intérprete | Instalación |
 |---|---|---|
 | Debian, Ubuntu, Raspberry Pi OS, Arch, Fedora, Alpine, Void, Gentoo, NixOS | Bash | `bash install/install.sh` o una receta de empaquetado de `packaging/` |

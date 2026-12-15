@@ -6,6 +6,8 @@ Open-source terminal prompt colour toolkit for **Linux, Windows, NetBSD and Free
 
 ## Installation
 
+On FreeBSD and NetBSD use an absolute installation prefix. Spaces are allowed. Quotes, backslashes, dollar signs, backticks and newlines are rejected before files are created.
+
 | Platform | Shell | Installation |
 |---|---|---|
 | Debian, Ubuntu, Raspberry Pi OS, Arch, Fedora, Alpine, Void, Gentoo, NixOS | Bash | `bash install/install.sh`, or use the recipe under `packaging/` |

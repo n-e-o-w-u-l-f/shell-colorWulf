@@ -88,16 +88,16 @@ eval "$original_prompt_command"
 
 # An owner-defined PS1 decorator is applied after Shell-Color regeneration.
 # It does not create a command wrapper or fork a network process.
+# Called indirectly by the runtime through SHELL_COLOR_PS1_DECORATOR.
+# shellcheck disable=SC2329
 shell_color_decorator_test() {
   PS1="[ UpdateWulf ::: cached ]"$'\n'"$PS1"
 }
-SHELL_COLOR_PS1_DECORATOR=shell_color_decorator_test
-shell-color-apply >/dev/null 2>&1
+SHELL_COLOR_PS1_DECORATOR=shell_color_decorator_test shell-color-apply >/dev/null 2>&1
 case "$PS1" in
   '[ UpdateWulf ::: cached ]'*) ;;
   *) printf 'Owner PS1 decorator did not survive Shell-Color apply.\n' >&2; exit 1 ;;
 esac
-unset SHELL_COLOR_PS1_DECORATOR
 unset -f shell_color_decorator_test
 
 # Path positioning is persisted and reflected in the active configuration.
@@ -113,9 +113,7 @@ if __shell_color_terminal_global_enabled; then
   printf 'Terminal-global recoloring unexpectedly enabled by default.\n' >&2
   exit 1
 fi
-SHELL_COLOR_TERMINAL_GLOBAL=1
-__shell_color_terminal_global_enabled
-unset SHELL_COLOR_TERMINAL_GLOBAL
+SHELL_COLOR_TERMINAL_GLOBAL=1 __shell_color_terminal_global_enabled
 
 # The colored cursor explicitly enables blinking and requests a blinking block.
 test "$(__shell_color_cursor_sequence '#5fffaf')" = $'\033]12;#5fffaf\007\033[?12h\033[1 q'

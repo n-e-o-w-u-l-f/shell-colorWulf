@@ -10,6 +10,21 @@ trap 'rm -rf "$tmp"' EXIT HUP INT TERM
 HOME="$tmp/home"
 export HOME
 mkdir -p "$HOME"
+for path in 'one\slash' "dollar\$sign" 'a`tick' 'a"quote' "a'quote" 'line
+break'; do
+  bad="$HOME/$path"
+  if sh "$root/install/install-netbsd.sh" --prefix "$bad" >/dev/null 2>&1; then
+    printf '%s\n' 'Unsafe startup path accepted' >&2
+    exit 1
+  else
+    [ "$?" -eq 2 ]
+  fi
+  [ ! -e "$bad" ]
+done
+[ ! -e "$HOME/.shrc" ]
+[ ! -e "$HOME/.profile" ]
+sh "$root/install/install-netbsd.sh" --prefix "$HOME/with spaces" --no-modify-rc >/dev/null
+[ -x "$HOME/with spaces/bin/shell-color-netbsd" ]
 printf '%s\n' "owner custom prompt" > "$HOME/.shrc"
 # The installer must not overwrite existing .shrc contents or duplicate its block.
 sh "$root/install/install-netbsd.sh" >/dev/null
@@ -34,12 +49,12 @@ fi
   PS1='OWNER> '
   . "$root/src/shell-color-netbsd.sh"
   [ "$SHELL_COLOR_NETBSD_ORIGINAL_PS1" = 'OWNER> ' ]
-  [ "$PS1" = '$(shell_color_netbsd_render)' ]
+  [ "$PS1" = "\$(shell_color_netbsd_render)" ]
   first=$(shell_color_netbsd_render)
   printf '%s' "$first" | grep -Fq 'brackets' && exit 1
   printf '%s' "$first" | grep -Fq '['
   . "$root/src/shell-color-netbsd.sh"
-  [ "$PS1" = '$(shell_color_netbsd_render)' ]
+  [ "$PS1" = "\$(shell_color_netbsd_render)" ]
   shell_color_netbsd_disable
   [ "$PS1" = 'OWNER> ' ]
 )

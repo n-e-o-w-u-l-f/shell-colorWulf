@@ -6,9 +6,25 @@ tmp=$(mktemp -d)
 trap 'rm -rf "$tmp"' EXIT HUP INT TERM
 HOME=$tmp/home; export HOME
 mkdir -p "$HOME"
+for path in 'one\slash' "dollar\$sign" 'a`tick' 'a"quote' "a'quote" 'line
+break'; do
+  bad="$HOME/$path"
+  if sh "$root/install/install-freebsd.sh" --prefix "$bad" >/dev/null 2>&1; then
+    printf '%s\n' 'Unsafe startup path accepted' >&2
+    exit 1
+  else
+    [ "$?" -eq 2 ]
+  fi
+  [ ! -e "$bad" ]
+done
+[ ! -e "$HOME/.shrc" ]
+[ ! -e "$HOME/.profile" ]
+sh "$root/install/install-freebsd.sh" --prefix "$HOME/with spaces" --no-modify-rc >/dev/null
+[ -x "$HOME/with spaces/bin/shell-color-freebsd" ]
 printf '%s\n' '# custom shrc' > "$HOME/.shrc"
 printf '%s\n' '# custom profile' > "$HOME/.profile"
-sh "$root/install/install-freebsd.sh" >/dev/null
+ENV="$tmp/installer-env" sh "$root/install/install-freebsd.sh" >/dev/null
+if grep -Fq "$tmp/installer-env" "$HOME/.profile"; then exit 1; fi
 sh "$root/install/install-freebsd.sh" >/dev/null
 [ "$(grep -c '^# >>> shell-color-freebsd >>>' "$HOME/.shrc")" -eq 1 ]
 [ "$(grep -c '^# >>> shell-color-freebsd-login >>>' "$HOME/.profile")" -eq 1 ]
@@ -25,6 +41,7 @@ if "$HOME/.local/bin/shell-color-freebsd" --set 999 >/dev/null 2>&1; then exit 1
 (
     SHELL_COLOR_FREEBSD_TEST=1; export SHELL_COLOR_FREEBSD_TEST
     TERM=xterm-256color; export TERM
+    NO_COLOR=''; export NO_COLOR
     PS1='OWNER> '
     . "$root/src/shell-color-freebsd.sh"
     [ "$SHELL_COLOR_FREEBSD_ORIGINAL_PS1" = 'OWNER> ' ]
@@ -41,6 +58,8 @@ if "$HOME/.local/bin/shell-color-freebsd" --set 999 >/dev/null 2>&1; then exit 1
 "$HOME/.local/bin/shell-color-freebsd" --style keep >/dev/null
 (
     SHELL_COLOR_FREEBSD_TEST=1; export SHELL_COLOR_FREEBSD_TEST
+    TERM=xterm-256color; export TERM
+    NO_COLOR=''; export NO_COLOR
     PS1='ORIGINAL! '
     . "$root/src/shell-color-freebsd.sh"
     [ "$PS1" = 'ORIGINAL! ' ]

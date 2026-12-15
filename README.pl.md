@@ -6,6 +6,8 @@ Shell-Color to narzędzie o otwartym kodzie źródłowym do zmiany kolorów znak
 
 ## Instalacja
 
+W systemach FreeBSD i NetBSD użyj ścieżki bezwzględnej. Spacje są dozwolone. Cudzysłowy, apostrofy, odwrotne ukośniki, znaki dolara, grawisy i znaki nowego wiersza są odrzucane przed utworzeniem plików.
+
 | Platforma | Powłoka | Instalacja |
 |---|---|---|
 | Debian, Ubuntu, Raspberry Pi OS, Arch, Fedora, Alpine, Void, Gentoo, NixOS | Bash | `bash install/install.sh` lub receptura pakietu z katalogu `packaging/` |
